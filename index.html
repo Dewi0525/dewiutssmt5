@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properti Indah - Jual & Sewa Rumah</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> <!-- Font eksternal untuk tampilan lebih menarik -->
+</head>
+<body>
+    <header>
+        <h1>Properti Indah</h1>
+        <nav>
+            <ul>
+                <li><a href="#hero">Beranda</a></li>
+                <li><a href="#listing">Listing</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <h2>Temukan Rumah Impian Anda Bersama Kami</h2>
+        <p>Jual, beli, dan sewa properti dengan mudah dan cepat. Kami siap membantu Anda menemukan hunian ideal.</p>
+        <a href="#listing" class="btn">Lihat Listing</a>
+    </section>
+
+    <section id="listing" class="listing">
+        <h2>Properti Terbaru</h2>
+        <div class="property-container">
+            <div class="property-card">
+                <img src="https://picsum.photos/400/250?random=1" alt="Rumah 1">
+                <h3>Rumah Minimalis di Semarang</h3>
+                <p>Harga: Rp 850.000.000</p>
+                <p>3 Kamar Tidur | 2 Kamar Mandi | 120 m²</p>
+                <a href="#" class="btn-detail">Detail</a>
+            </div>
+            <div class="property-card">
+                <img src="https://picsum.photos/400/250?random=2" alt="Rumah 2">
+                <h3>Apartemen Mewah di Jakarta</h3>
+                <p>Harga: Rp 1.200.000.000</p>
+                <p>2 Kamar Tidur | 1 Kamar Mandi | 90 m²</p>
+                <a href="#" class="btn-detail">Detail</a>
+            </div>
+            <div class="property-card">
+                <img src="https://picsum.photos/400/250?random=3" alt="Rumah 3">
+                <h3>Villa Nyaman di Bali</h3>
+                <p>Harga: Rp 2.500.000.000</p>
+                <p>4 Kamar Tidur | 3 Kamar Mandi | 200 m²</p>
+                <a href="#" class="btn-detail">Detail</a>
+            </div>
+            <!-- Properti tambahan untuk lebih lengkap -->
+            <div class="property-card">
+                <img src="https://picsum.photos/400/250?random=4" alt="Rumah 4">
+                <h3>Rumah Keluarga di Surabaya</h3>
+                <p>Harga: Rp 950.000.000</p>
+                <p>4 Kamar Tidur | 3 Kamar Mandi | 150 m²</p>
+                <a href="#" class="btn-detail">Detail</a>
+            </div>
+            <div class="property-card">
+                <img src="https://picsum.photos/400/250?random=5" alt="Rumah 5">
+                <h3>Kondominium Modern di Bandung</h3>
+                <p>Harga: Rp 1.500.000.000</p>
+                <p>3 Kamar Tidur | 2 Kamar Mandi | 110 m²</p>
+                <a href="#" class="btn-detail">Detail</a>
+            </div>
+            <div class="property-card">
+                <img src="https://picsum.photos/400/250?random=6" alt="Rumah 6">
+                <h3>Tanah Kavling di Yogyakarta</h3>
+                <p>Harga: Rp 500.000.000</p>
+                <p>Luas: 300 m² | Cocok untuk bangun rumah</p>
+                <a href="#" class="btn-detail">Detail</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Tentang Kami</h2>
+        <div class="about-content">
+            <img src="https://picsum.photos/600/400?random=7" alt="Tim Properti Indah">
+            <div class="about-text">
+                <p>Properti Indah adalah agen properti terpercaya yang telah membantu ribuan orang menemukan rumah impian mereka sejak 2010. Kami berkomitmen untuk memberikan layanan terbaik dengan harga transparan dan proses yang cepat.</p>
+                <p>Tim kami terdiri dari para ahli properti yang berpengalaman, siap membantu Anda dalam jual beli, sewa, atau konsultasi properti.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>Testimonial Pelanggan</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <p>"Properti Indah membantu saya menemukan rumah yang sempurna untuk keluarga. Prosesnya sangat mudah dan cepat!"</p>
+                <cite>- Andi, Jakarta</cite>
+            </div>
+            <div class="testimonial">
+                <p>"Layanan sewa apartemen mereka luar biasa. Harga kompetitif dan lokasi strategis."</p>
+                <cite>- Sari, Bali</cite>
+            </div>
+            <div class="testimonial">
+                <p>"Tim yang profesional dan ramah. Terima kasih Properti Indah!"</p>
+                <cite>- Budi, Semarang</cite>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Kontak Kami</h2>
+        <p>Hubungi kami untuk konsultasi gratis atau informasi lebih lanjut.</p>
+        <form action="#" method="post">
+            <label for="name">Nama:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Pesan:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            
+            <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+        <div class="contact-info">
+            <p><strong>Alamat:</strong> Jl. Properti Indah No. 123, Jakarta</p>
+            <p><strong>Telepon:</strong> (021) 123-4567</p>
+            <p><strong>Email:</strong> info@propertiindah.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Properti Indah | Semua Hak Dilindungi</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+    </footer>
+</body>
+</html>
